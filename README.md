@@ -8,7 +8,7 @@ I test web and mobile products. Manual first, then the API, then automation for 
 
 | Area | What I do | Tools |
 | --- | --- | --- |
-| **Manual**<br>functional, smoke, regression, negative | Write the cases from the requirements, run them, and log defects a developer can reproduce on the first read. | `test case design` `Excel` |
+| **Manual**<br>functional, smoke, regression, negative | Write the cases from the requirements, run them, and log defects a developer can reproduce on the first read. | `test case design` `Excel` `Jira` |
 | **API**<br>auth, OTP, appointments, users | Cover every endpoint against the spec, then check what the database says after the call. | `Postman` `Swagger` `SQL` |
 | **Automation**<br>login, search, contact, titles | Automate the flows worth repeating, on a Page Object Model so the suite survives a redesign. | `Selenium` `TestNG` `Maven` |
 
