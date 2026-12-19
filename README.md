@@ -1,84 +1,32 @@
-<!-- README.md -->
+# Esraa Mohamed
 
-<p align="center">
-<img src="https://github.com/EsraaMohamed5.png" alt="Esraa Mohamed" width="150" style="border-radius:50%;" />
-</p>
+Junior QA engineer: manual, API and automation testing.
+I test web and mobile products, write test cases that find real defects,
+and automate the checks worth repeating.
 
-<h1 align="center">👋 Hi, I'm Esraa </h1>
-<p style="font-size=5px;">
-  Motivated and detail-oriented computer science student with hands-on experience in software 
-  development.
-</p>
+## What I work with
 
+| Area | Tools |
+| --- | --- |
+| Manual testing | Test case design, functional, smoke, regression and negative testing, Jira |
+| API testing | Postman, Swagger, REST |
+| Automation | Selenium WebDriver, TestNG, Page Object Model, Maven, Java |
+| Languages | Java, Python, C#, C++, JavaScript, SQL |
+| Web and data | React, Node.js, HTML/CSS, MySQL, SQL Server |
 
-## 🛠️ Tech Stack
+## Testing work
 
-| Domain            | Technologies                                        |
-|------------------|------------------------------------------------------|
-| Languages         | C#, Java, Python, C++, SQL                          |
-| Web Development   | HTML, CSS, JavaScript, Bootstrap                    |
-| Tools & Databases | Git, GitHub, MySQL, SQL Server                      |
+- **Healthcare AI Assistant, testing project**: manual, API and automation testing for a healthcare web app (DEPI). Eight UI tests in Selenium/TestNG on a Page Object Model, a 50-request Postman collection, and written test cases for the manual and API passes.
+- **Wider, 2026**: seven months testing AI agent workflows: reproduction steps, defect reports, and re-testing fixes until they held.
 
----
+## Other projects
 
-## 🌟 Featured Projects
+- **AEXIS**: exoplanet candidate classifier on NASA Kepler data. Team project from NASA Space Apps: 90% accuracy on the full model, 69% on the five-feature model built for the web app.
+- **compiler**: a lexer and recursive-descent parser in C++ for a small language with its own keywords.
+- **OS**, a FAT file system simulator in C#: superblock, FAT table, directory entries and a virtual disk.
 
-### 🎮 Guess the Number Game (Python)
-Fun console game using conditions and input validation.  
-🔗 [GitHub Repo](https://github.com/EsraaMohamed5)
+## Now
 
----
+Building one end-to-end QA portfolio on a public practice store: test plan, manual cases, Postman collection, a Selenium suite in CI, and a performance run. It lands here in the next few weeks.
 
-### 📝 Exam System (C# – OOP)
-Console app for multi-subject exams with OOP structure and result processing.  
-🔗 [GitHub Repo](https://github.com/EsraaMohamed5/ProjectOOP_C-)
-
----
-
-### 📌 TradeX Website
-Responsive landing page with reusable Bootstrap components.  
-🔗 [Live Site](https://esraamohamed5.github.io/TradeX/)  
-🔗 [GitHub Repo](https://github.com/EsraaMohamed5/TradeX)
-
----
-
-### 🌍 World Site
-Simple multi-page site showcasing structured layout and styling.  
-🔗 [Live Site](https://esraamohamed5.github.io/world-site/)  
-🔗 [GitHub Repo](https://esraamohamed5.github.io/world-site/)
-
----
-
-### 🚀 AXIT Landing Page  
-Beginner landing page focused on layout structure and responsive form design using HTML & CSS.  
-🔗 [Live Site](https://esraamohamed5.github.io/AXIT/)  
-🔗 [GitHub Repo](https://github.com/EsraaMohamed5/AXIT)
-
----
-
-
-
-## 📫 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-EsraaMohamed-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/esraa-mohamed-146692248/)
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EsraaMohamed5&show_icons=true&theme=dark" alt="GitHub Stats" />
-</p>
-
-<!--
-**EsraaMohamed5/EsraaMohamed5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+esraamohamed4971@gmail.com · [LinkedIn](https://www.linkedin.com/in/esraa-mohamed-146692248)
